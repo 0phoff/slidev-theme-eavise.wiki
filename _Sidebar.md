@@ -4,9 +4,9 @@
 <div align="center">
 
 [HOME](home)  
-[GETTING STARTED](getting started)  
+[GETTING STARTED](getting_started)  
 [SLOTS](slots)    
-[CSS CLASSES](css classes)
+[CSS CLASSES](css_classes)
 
 ---
 
