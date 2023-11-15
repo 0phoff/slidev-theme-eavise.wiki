@@ -6,7 +6,7 @@
 [HOME](Home)  
 [GETTING STARTED](Getting-Started)  
 [SLOTS](Slots)    
-[CSS CLASSES](CSS-Classes)
+[CSS TIPS](CSS-Tips)
 
 ---
 
