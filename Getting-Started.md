@@ -13,7 +13,7 @@ One downside of this approach is that each presentation will download a separate
 We thus recommend installing [pnpm](https://pnpm.io/installation), as this package manager will only download the various versions of a package once and then symlinks the correct folder whenever you create a new presentation.
 
 ```shell
-# After install NodeJS and NPM
+# After installing NodeJS and NPM
 npm install -g pnpm
 ```
 
