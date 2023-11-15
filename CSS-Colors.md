@@ -1,6 +1,9 @@
 The theme exposes quite a few colors as CSS variables.  
 You can use these in your CSS code as `var(--<color-name>)` or in your UnoCSS classes as `<class-name>-$<color-name>`.
 
+> **NOTE**  
+> You might need to refresh this page a few times before all images are correctly shown.
+
 
 ## KU Leuven colors
 Colors taken from the [KU Leuven Website](https://associatie.kuleuven.be/huisstijl/kleuren).
