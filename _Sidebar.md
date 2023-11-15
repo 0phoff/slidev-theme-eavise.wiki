@@ -1,4 +1,4 @@
-<!-- Please keep the layouts & components alphabetically organised! -->
+<!-- Please keep the layouts, components & CSS categories alphabetically organized! -->
 
 <br/>
 <div align="center">
@@ -31,5 +31,18 @@
 [ICON EAVISE](Icon-Eavise-Component)  
 [LOGO EAVISE](Logo-Eavise-Component)  
 [LOGO EAVISE KUL](Logo-Eavise-KUL-Component)  
+
+---
+
+**CSS**
+
+[COLORS](CSS-Colors)  
+[BG IMAGE](BG-Image-Class)
+[BG OVERLAY](BG-Overlay-Class)
+[CLUSTER](Cluster-Class)
+[COLUMN](Column-Class)
+[PILE](Pile-Class)
+[ROW](Row-Class)
+[STACK](Stack-Class)
 
 </div>
