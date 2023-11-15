@@ -56,7 +56,6 @@ Slidev provides a handy starter template to get started.
 
 
 ## [03] Create your presentation
-You are now ready to create your presentation by editing the `slides.md` file.
-
+You are now ready to create your presentation by editing the `slides.md` file.  
 Refer to the [slidev documentation](https://sli.dev/guide) for the specifics about the syntax for writing your slides.
 This wiki then contains additional information about the features of the eavise theme.
