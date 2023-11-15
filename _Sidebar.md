@@ -37,12 +37,12 @@
 **CSS**
 
 [COLORS](CSS-Colors)  
-[BG IMAGE](BG-Image-Class)
-[BG OVERLAY](BG-Overlay-Class)
-[CLUSTER](Cluster-Class)
-[COLUMN](Column-Class)
-[PILE](Pile-Class)
-[ROW](Row-Class)
-[STACK](Stack-Class)
+[BG IMAGE](BG-Image-Class)  
+[BG OVERLAY](BG-Overlay-Class)  
+[CLUSTER](Cluster-Class)  
+[COLUMN](Column-Class)  
+[PILE](Pile-Class)  
+[ROW](Row-Class)  
+[STACK](Stack-Class)  
 
 </div>
