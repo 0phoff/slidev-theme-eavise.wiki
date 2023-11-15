@@ -3,33 +3,33 @@
 <br/>
 <div align="center">
 
-[HOME](home)  
-[GETTING STARTED](getting_started)  
-[SLOTS](slots)    
-[CSS CLASSES](css_classes)
+[HOME](Home)  
+[GETTING STARTED](Getting_Started)  
+[SLOTS](Slots)    
+[CSS CLASSES](CSS_Classes)
 
 ---
 
 **LAYOUTS**
 
-[CLUSTER](layouts-cluster)  
-[COLUMN](layouts-column)  
-[COVER](layouts-cover)  
-[DEFAULT](layouts-default)  
-[IMAGE](layouts-image)  
-[PILE](layouts-pile)  
-[ROW](layouts-row)  
-[SECTION](layouts-section)  
-[STACK](layouts-stack)  
+[CLUSTER](Cluster-Layout)  
+[COLUMN](Column-Layout)  
+[COVER](Cover-Layout)  
+[DEFAULT](Default-Layout)  
+[IMAGE](Image-Layout)  
+[PILE](Pile-Layout)  
+[ROW](Row-Layout)  
+[SECTION](Section-Layout)  
+[STACK](Stack-Layout)  
 
 ---
 
 **COMPONENTS**
 
-[BLOCK](components-block)  
-[HEXAGON](components-hexagon)  
-[ICON EAVISE](components-icon_eavise)  
-[LOGO EAVISE](components-logo_eavise)  
-[LOGO EAVISE KUL](components-logo_eavise_kul)  
+[BLOCK](Block_Component)  
+[HEXAGON](Hexagon_Component)  
+[ICON EAVISE](Icon_Eavise-Component)  
+[LOGO EAVISE](Logo_Eavise-Component)  
+[LOGO EAVISE KUL](Logo_Eavise_KUL-Component)  
 
 </div>
