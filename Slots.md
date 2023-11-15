@@ -187,3 +187,7 @@ Note that there is no margin applied by default anymore.
 ```
 
 </details>
+
+> **HINT**  
+> While providing your own styling of `.slot-content` is fine, you can also take a look at the various predefined styles in order to get a head start.
+> The example given for scenario 2 is actually the implementation of the [Stack Layout](Stack-Layout).
