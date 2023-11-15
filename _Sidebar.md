@@ -3,7 +3,7 @@
 <br/>
 <div align="center">
 
-[HOME](Home)  
+[HOME](/)  
 [GETTING STARTED](Getting-Started)  
 [SLOTS](Slots)    
 [CSS TIPS](CSS-Tips)
