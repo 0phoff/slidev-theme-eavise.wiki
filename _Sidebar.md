@@ -4,9 +4,9 @@
 <div align="center">
 
 [HOME](Home)  
-[GETTING STARTED](Getting_Started)  
+[GETTING STARTED](Getting-Started)  
 [SLOTS](Slots)    
-[CSS CLASSES](CSS_Classes)
+[CSS CLASSES](CSS-Classes)
 
 ---
 
@@ -26,10 +26,10 @@
 
 **COMPONENTS**
 
-[BLOCK](Block_Component)  
-[HEXAGON](Hexagon_Component)  
-[ICON EAVISE](Icon_Eavise-Component)  
-[LOGO EAVISE](Logo_Eavise-Component)  
-[LOGO EAVISE KUL](Logo_Eavise_KUL-Component)  
+[BLOCK](Block-Component)  
+[HEXAGON](Hexagon-Component)  
+[ICON EAVISE](Icon-Eavise-Component)  
+[LOGO EAVISE](Logo-Eavise-Component)  
+[LOGO EAVISE KUL](Logo-Eavise-KUL-Component)  
 
 </div>
