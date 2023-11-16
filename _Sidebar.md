@@ -5,7 +5,7 @@
 
 [HOME](Home)  
 [GETTING STARTED](Getting-Started)  
-[THEME CONFIG](Theme-Config)  
+[THEME CONFIG](Theme-Configuration)  
 [SLOTS](Slots)    
 [CSS TIPS](CSS-Tips)
 
