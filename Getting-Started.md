@@ -57,7 +57,14 @@ Slidev provides a handy starter template to get started.
 
 ## [03] Create your presentation
 You are now ready to create your presentation by editing the `slides.md` file.  
-Refer to the [slidev documentation](https://sli.dev/guide) for the specifics about the syntax for writing your slides.
+Refer to the [Slidev documentation](https://sli.dev/guide) for the specifics about the syntax for writing your slides.
 Optionally, you can [configure this theme](Theme-Configuration) to your likings.
 
-This wiki contains additional information about the various features of the eavise theme.
+This wiki contains additional information about the various features of the eavise theme.  
+The _layouts_ section shows all the pre-made layouts you can choose from.
+Unless you override it, all you slides will use the [default layout](Default-Layout).
+The only exception to this rule is that the first slide of a presentation will always be created with the [cover layout](Cover-Layout).
+All the other layouts are there for your convenience and require you to actively enable them by setting `layout: <name>` in your slide frontmatter.  
+The _components_ section shows a few Vue components we already made for you.
+Feel free to use them in your presentation by entering `<CamelCasedComponentName />`.  
+Finally, the _css_ section shows some predefined css classes and variables which you can use to more easily style your presentation.
