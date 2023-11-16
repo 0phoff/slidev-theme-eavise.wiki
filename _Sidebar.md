@@ -7,7 +7,7 @@
 [GETTING STARTED](Getting-Started)  
 [THEME CONFIG](Theme-Configuration)  
 [SLOTS](Slots)    
-[CSS TIPS](CSS-Tips)
+[TIPS & TRICKS](Tips-&-Tricks)
 
 ---
 
