@@ -234,3 +234,11 @@ slide content
 
 ## Smaller titles
 If you find that the slide title takes too much space in the [default layout](Default-Layout), you can simply use a smaller heading style (`h2`, `h3`, etc) which will decrease the font-size and height of the banners.
+
+
+## Export to PDF
+You can export your slides to a PDF by running `pnpm run export` (requires the installation of chromium-playwright: `pnpm add -D chromium-playwright`).
+
+Sometimes, some of your slides might not be displayed correctly.
+One possible solution is to use the `--per-slide` flag whenever you export.
+You can either add this flag to the command written above or you can add it to the `export` command specified in your `package.json` file.
