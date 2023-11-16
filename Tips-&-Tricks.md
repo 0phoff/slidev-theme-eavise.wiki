@@ -45,7 +45,7 @@ We go back to the crimson color.
 </details>
 
 
-## Scoped Styles
+## Scoped styles
 The easiest way to style you slides is to add a `<style />` tag in your markdown file.
 These style tags are scoped by default, which means that you can simply use `div`, `h1`, `span`, etc. as selectors and it will only apply to your current style.
 
@@ -138,7 +138,7 @@ While having a complete understanding of all the newest CSS concepts is not nece
 - [Grid cheatsheet](https://css-tricks.com/snippets/css/complete-guide-grid/)
 
 
-## Predefined Classes
+## Predefined classes
 Most of the layouts provided by this theme were created with a single CSS class with the same name as the layout.  
 You can often reuse these classes in (sub-)parts of your own layouts instead of rewriting them with UnoCSS classes or manual styling.
 
@@ -232,5 +232,5 @@ slide content
 </details>
 
 
-## Smaller Titles
+## Smaller titles
 If you find that the slide title takes too much space in the [default layout](Default-Layout), you can simply use a smaller heading style (`h2`, `h3`, etc) which will decrease the font-size and height of the banners.
