@@ -1,4 +1,48 @@
-This page contains a variety of CSS tips and tricks that can be useful for creating your slides.
+This page contains a variety of tips and tricks that can be useful for creating your slides.
+
+
+## Pages
+Many layouts in this theme take a `color` argument in order to override the `slidev-theme-primary` color for that slide.
+One use case is to have a different primary color for each section of your presentation.
+However, it quickly becomes tedious and error prone to have to specify the same color on each slide over and over.
+
+This is where [multiple entries](https://sli.dev/guide/syntax.html#multiple-entries) come into play.
+This feature allows you to split a presentation into multiple files, which you then insert into your main `slides.md` file.
+Whenever you import a file, you can specify other configuration options in your frontmatter, which will be copied over to each slide of the imported document.
+Going back to our `color` argument, this allows us to specify a single color when you import the document, which will be used for all the slides in the imported page.
+
+<details>
+<summary>Code</summary>
+
+```md
+<!-- slides.md -->
+---
+src: ./section-01.md
+color: crimson
+---
+```
+
+```md
+<!-- section-01.md -->
+# Slide 1
+This slide has a crimson color.
+
+---
+color: teal
+---
+
+# Slide 2
+The color is overridden to be teal here.
+
+---
+
+# Slide 3
+We go back to the crimson color.
+
+---
+```
+
+</details>
 
 
 ## Scoped Styles
@@ -99,3 +143,7 @@ Most of the layouts provided by this theme were created with a single CSS class 
 You can often reuse these classes in (sub-)parts of your own layouts instead of rewriting them with UnoCSS classes or manual styling.
 
 You can find more information about these classes in this wiki by looking under the CSS heading in the sidebar!
+
+
+## Smaller Titles
+If you find that the slide title takes too much space in the [default layout](Default-Layout), you can simply use a smaller heading style (`h2`, `h3`, etc) which will decrease the font-size and height of the banners.
