@@ -145,5 +145,92 @@ You can often reuse these classes in (sub-)parts of your own layouts instead of 
 You can find more information about these classes in this wiki by looking under the CSS heading in the sidebar!
 
 
+## `class` and `content-class` slide attributes
+You can style the element that contains the entire slide, by selecting `.slidev-layout` in the locally scoped style of your current slide.
+However, it is often simpler to provide a `class` attribute to your slide with UnoCSS classes instead.
+The same goes for the `:deep(.slot-content)` selector and the `content-class` attribute for slide layouts that have a `::content::` slot.
+
+<details>
+<summary>Code</summary>
+
+The following code blocks do the same thing.
+
+<table>
+<tr>
+<td>
+
+```md
+# Slide 1
+slide content
+
+<style>
+.slidev-layout {
+  background: tomato;
+}
+</style>
+                      
+---
+```
+
+</td>
+<td>
+
+```md
+---
+class: bg-tomato
+---
+
+# Slide 1
+slide content
+
+---
+                      
+                      
+```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+```md
+# Slide 2
+slide content
+
+<style>
+:deep(.slot-content) {
+  padding: 1rem;
+}
+</style>
+                      
+---
+```
+
+</td>
+<td>
+
+```md
+---
+content-class: p-[1rem]
+---
+
+# Slide 2
+slide content
+
+---
+                      
+                      
+```
+
+</td>
+</tr>
+</table>
+
+</details>
+
+
 ## Smaller Titles
 If you find that the slide title takes too much space in the [default layout](Default-Layout), you can simply use a smaller heading style (`h2`, `h3`, etc) which will decrease the font-size and height of the banners.
