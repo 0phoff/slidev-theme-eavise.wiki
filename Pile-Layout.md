@@ -1,4 +1,4 @@
-The Pile layout is a [default](https://github.com/0phoff/slidev-theme-eavise/wiki/Default-Layout) variant with the [pile](https://github.com/0phoff/slidev-theme-eavise/wiki/Stack-Class) class applied to its ::content:: slot.
+The pile layout is a [default](https://github.com/0phoff/slidev-theme-eavise/wiki/Default-Layout) variant with the [pile](https://github.com/0phoff/slidev-theme-eavise/wiki/Stack-Class) class applied to its ::content:: slot.
 
 This layout centers all of the elements (inside `::content::`) in the middle of the slide, on top of each other.
 When designing this layout, we had two different use cases in mind:
