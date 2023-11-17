@@ -3,7 +3,6 @@ As such it usually contains your presentation title (+subtitle), author names, d
 
 
 ## Arguments
-
 | Name | Type | Description | Default |
 |------|------|-------------|---------|
 | author | String | Name of the author(s) of the presentation |
@@ -18,7 +17,6 @@ As such it usually contains your presentation title (+subtitle), author names, d
 
 
 ## Slots
-
 ### `::logo::`
 You can use this slot to add extra logos next to the eavise one.
 You should add them as `<img />` tags and not markdown as the wrapping paragraph otherwise messes with the layout.
