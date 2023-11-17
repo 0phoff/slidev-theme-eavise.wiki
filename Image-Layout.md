@@ -5,7 +5,7 @@ It is the base class for other layouts as well ([cover](Cover-Layout), [section]
 ## Arguments
 | Name | Type | Description | Default |
 |------|------|-------------|---------|
-| color | String | Background color | undefined |
+| color | String | Background color |
 | color-opacity | Number | Opacity of the background color | 0.75 if image else 1 |
 | image | String | Background image (can be local file or URL) |
 | image-opacity | Number | Opacity of the background image | 1 |
