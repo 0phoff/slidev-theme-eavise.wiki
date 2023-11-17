@@ -123,8 +123,19 @@ Many layouts defined in this theme use slots to be able to modify different part
 While most of them are straightforward, the `::content::` slot in the default layout might be less intuitive.
 The reason for its existence is that the default layout caters to two different usage scenarios.
 
-Firstly, it allows you to enter content, which will be laid out as a regular web page would with block elements.
-To use this mode, simply enter your content in the slide without using any slots.
+Roughly speaking, the default layout is constructed as follows:
+```vue
+<div class="slidev-layout flex flex-col">
+  <div class="slot-default">
+    <slot />
+  </div>
+  <div class="slot-content flex-grow">
+    <slot name="slot-content" />
+  </div>
+</div>
+```
+
+The first use case is to enter your content in the `::default::` slot, where each element will be laid out as a regular web page would.
 If your first element is a title, it will be styled in a banner and we add some margin between this title and the next element.
 Additionally, all elements except the title get a left-margin so that your content does not stick to the side of your slide.
 
@@ -132,6 +143,8 @@ However, more often than not you want to lay out the content of your slide diffe
 Maybe you want to center the content vertically, use multiple columns or even arrange all the items in a grid.
 In that case these default margins are annoying and ideally you want a container around the content that takes up all of the vertical whitespace in the slide.
 This is exactly what you get when you use the `::content::` slot.
+By adding a `flex-grow`, the wrapper around the content will effectively grow to take up all remaining space of the slide, allowing you to more easily organize your content.
+Because this slot is meant for more advanced placement, it does not provide any default styling of its children whatsoever.
 In order to style the div that contains your content you can either pass classes to the `content-class` argument of the layout or you can style the div directly with the `:deep(.slot-content)` selector.
 
 <table>
