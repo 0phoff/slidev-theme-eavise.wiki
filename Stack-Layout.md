@@ -57,40 +57,6 @@ By default the content is centered on the page.
 </details>
 
 <details>
-<summary>Minimal</summary>
-<table>
-<td width='50%'>
-
-![stack-minimal](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/083c3e1b-007f-4ffe-9362-47b1069f9fe1)
-
-</td>
-<td width='50%'>
-
-```md
-<!-- Set `style: minimal` in the top frontmatter -->
-
----
-layout: stack
----
-
-# Slide Title
-::content::
-
-Each element of the content slot gets stacked with a flexbox.
-
-1. ABC
-2. DEF
-
-By default the content is centered on the page.
-
----
-```
-
-</td>
-</table>
-</details>
-
-<details>
 <summary>Justify Start</summary>
 <table>
 <td width='50%'>
