@@ -88,7 +88,14 @@ color-opacity: 0.5
 layout: image
 class: stack text-center text-black font-600
 image: https://images.unsplash.com/...
-color: 'linear-gradient(45deg, #eea2a2 0%, #bbc1bf 19%, #57c6e1 42%, #b49fda 79%, #7ac5d8 100%)'
+color: 'linear-gradient(
+  45deg,
+  #eea2a2 0%,
+  #bbc1bf 19%,
+  #57c6e1 42%,
+  #b49fda 79%,
+  #7ac5d8 100%
+)'
 ---
 
 ## This wall is white
