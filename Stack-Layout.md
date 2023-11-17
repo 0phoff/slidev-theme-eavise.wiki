@@ -1,4 +1,4 @@
-The Stack layout is a [default](Default-Layout) variant with the [stack](Stack-Class) class applied to its `::content::` slot.
+The stack layout is a [default](Default-Layout) variant with the [stack](Stack-Class) class applied to its `::content::` slot.
 
 Compared to the [column](Column-Layout) and [row](Row-Layout) layouts, this layout uses a flexbox instead of grid.
 This means the size of the rows/columns are defined by the size of the children instead of being equally distributed.
