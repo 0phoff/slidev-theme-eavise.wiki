@@ -41,7 +41,7 @@ layout: column
 # Slide Title
 ::content::
 
-<div class="bg-$kul-blue-400 text-white w-full text-center">
+<div class="bg-$kul-blue-200 text-white w-full text-center">
 Every child is a separate column.
 </div>
 
