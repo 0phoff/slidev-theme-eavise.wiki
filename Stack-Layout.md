@@ -143,7 +143,9 @@ content-class: flex-row px-15 gap-10
 
 Each element of the content slot gets stacked with a flexbox.
 
-We changed the orientation and added horizontal padding and a gap between the elements.
+We changed the orientation,
+added horizontal padding
+and a gap between the elements.
 
 ---
 ```
