@@ -82,7 +82,8 @@ content-class: text-center
 # Slide Title
 ::content::
 
-You can optionally specify the number of rows, so that even empty rows get created.
+You can optionally specify the number of rows,
+so that even empty rows get created.
 
 paragraph 2
 
