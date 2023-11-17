@@ -80,7 +80,8 @@ Each element of the content slot gets stacked with a flexbox.
 1. ABC
 2. DEF
 
-We put the content at the top and added a gap between each element.
+We put the content at the top
+and added a gap between each element.
 
 ---
 ```
@@ -113,7 +114,8 @@ Each element of the content slot gets stacked with a flexbox.
 1. ABC
 2. DEF
 
-We added vertical padding and spread out the elements in the remaining space.
+We added vertical padding
+and spread out the elements in the remaining space.
 
 ---
 ```
