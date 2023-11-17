@@ -19,9 +19,14 @@ As such it usually contains your presentation title (+subtitle), author names, d
 
 ## Slots
 
-| Name | Use Case |
-|------|----------|
-| ::logo:: | You can use this slot to add extra logos next to the eavise one. You should add them as `<img />` tags and not markdown as the wrapping paragraph otherwise messes with the layout. |
+### `::logo::`
+You can use this slot to add extra logos next to the eavise one.
+You should add them as `<img />` tags and not markdown as the wrapping paragraph otherwise messes with the layout.
+
+> **NOTE**  
+> By default the logos are placed in a `flex` container, which allows the logos to shrink to fit into the provided place.
+> Because we do not know what type of logos a user might add (different aspect ratios), we did not enable `flex-grow` to make the logos grow to fill all available space.
+> If a logo looks very small, you can either put an explicit width in the image tag (eg. `width="400"`), or enable enable flex-grow with a style tag (eg. `:deep(.logo img) { flex-grow: 1 !important; }`)
 
 
 ## Examples
