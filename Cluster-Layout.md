@@ -1,4 +1,4 @@
-The Cluster layout is a [default](Default-Layout) variant with the [cluster](Cluster-Class) class applied to its `::content::` slot.
+The cluster layout is a [default](Default-Layout) variant with the [cluster](Cluster-Class) class applied to its `::content::` slot.
 It places the `::content::` in an MxN grid.
 
 
