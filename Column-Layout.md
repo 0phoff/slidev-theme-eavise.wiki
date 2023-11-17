@@ -1,4 +1,4 @@
-The Column layout is a [default](Default-Layout) variant with the [column](Column-Class) class applied to its `::content::` slot.
+The column layout is a [default](Default-Layout) variant with the [column](Column-Class) class applied to its `::content::` slot.
 Every direct child of the `::content::` slot is placed in its own column.
 
 
