@@ -1,5 +1,6 @@
 The cover layout is used as the first slide of your presentation.
 As such it usually contains your presentation title (+subtitle), author names, date, logos, etc.
+Internally, it is using the [image layout](Image-Layout) and thus can utilize all of its arguments.
 
 
 ## Arguments
