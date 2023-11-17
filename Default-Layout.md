@@ -9,26 +9,9 @@ The default layout is used for most of your slides and -as its name implies- is 
 
 ## Slots
 ### `::content::`
-Roughly speaking, the default layout is constructed as follows:
-
-```vue
-<div class="slidev-layout flex flex-col">
-  <div class="slot-default">
-    <slot />
-  </div>
-  <div class="slot-content flex-grow">
-    <slot name="slot-content" />
-  </div>
-</div>
-```
-
-As you can see it is perfectly valid to place all of your content in the `::default::` slot.
-We even provide some default styling for your content in there (first element if it is a title, and some default margin for all others).
-
-However, sometimes you want to be able to center your content vertically or use the remaining space of the slide in a different way.
-This is where the `::content::` slot comes in.
-By adding a `flex-grow`, the wrapper around the content will effectively grow to take up all remaining space of the slide, allowing you to more easily organize your content.
-Because this slot is meant for more advanced placement, it does not provide any default styling of its children whatsoever.
+The wrapper element around this slot automatically grows to take up all the remaining space of your slide.
+This allows you to more easily place your content where you want it.
+You can read more about the difference between the `::default::` and `::content::` slots [here](Slots).
 
 > **HINT**  
 > It is fairly straightforward to place your `::content::` by applying some UnoCSS classes through the `content-class` argument.
