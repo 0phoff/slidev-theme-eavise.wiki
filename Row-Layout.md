@@ -1,4 +1,4 @@
-The Row layout is a [default](Default-Layout) variant with the [row](Row-Class) class applied to its `::content::` slot.
+The row layout is a [default](Default-Layout) variant with the [row](Row-Class) class applied to its `::content::` slot.
 Every direct child of the `::content::` slot is placed in its own row.
 
 Compared to the [stack layout](https://github.com/0phoff/slidev-theme-eavise/wiki/STack-Layout), this layout uses a grid instead of flexbox. This means the size of the rows are equally distributed instead of being defined by the size of the children.
