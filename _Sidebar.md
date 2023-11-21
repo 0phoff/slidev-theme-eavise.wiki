@@ -29,9 +29,9 @@
 
 [BLOCK](Block-Component)  
 [HEXAGON](Hexagon-Component)  
-[ICON EAVISE](Icon-Eavise-Component)  
-[LOGO EAVISE](Logo-Eavise-Component)  
-[LOGO EAVISE KUL](Logo-Eavise-KUL-Component)  
+[ICON EAVISE](IconEavise-Component)  
+[LOGO EAVISE](LogoEavise-Component)  
+[LOGO EAVISE KUL](LogoEaviseKUL-Component)  
 
 ---
 
