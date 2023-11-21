@@ -13,14 +13,14 @@ This class creates an MxN grid for you to place content in.
 ```css
 /* Base Styling */
 .cluster {
-  display: grid;
-  grid-template-columns: repeat(var(--columns), 1fr);
-  grid-template-rows: repeat(var(--rows), 1fr);
+    display: grid;
+    grid-template-columns: repeat(var(--columns), 1fr);
+    grid-template-rows: repeat(var(--rows), 1fr);
 }
 
 /* Overridable Styling */
 :where(.cluster) {
-  grid-auto-rows: 1fr;
-  place-items: center;
+    grid-auto-rows: 1fr;
+    place-items: center;
 }
 ```
