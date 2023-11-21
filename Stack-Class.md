@@ -1,41 +1,24 @@
-> **TODO**  
-> This is an empty template for the CSS class documentation.  
-> If you are seeing this, it means the documentation for this CSS class has not been written yet...
+This class creates a CSS flexbox for you to place content in.
+
+> **HINT**  
+> The [stack layout](Stack-Layout) is a default layout with this `.stack` class added to the `::content::` slot wrapper.
 
 
 ## Variables
-| Name | Description | Default |
-|------|-------------|---------|
+/
 
 
 ## CSS
 ```css
 /* Base Styling */
-.TODO {
-
+.stack {
+    display: flex;
 }
 
 /* Overridable Styling */
-:where(.TODO) {
-
+:where(.stack) {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 ```
-
-
-## Examples
-<details>
-<summary>Example Name</summary>
-<table>
-<td width='50%'>
-
-<!-- IMAGE -->
-
-</td>
-<td width='50%'>
-
-```md
-```
-
-</td>
-</table>
-</details>
