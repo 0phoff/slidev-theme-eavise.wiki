@@ -8,7 +8,7 @@
 |------|-------------|---------|
 
 
-## Styling
+## CSS
 ```css
 /* Base Styling */
 .TODO {
