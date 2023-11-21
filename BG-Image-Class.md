@@ -1,5 +1,5 @@
 This class adds a background image to your element.
-The image as added as a CSS background image on the `::before` pseudo-element.
+The image is added as a CSS background image on the `::before` pseudo-element.
 This allows us to add filters, transforms and change the opacity without affecting the actual content of your element.
 
 > **HINT**  
