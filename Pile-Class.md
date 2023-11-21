@@ -1,41 +1,30 @@
-> **TODO**  
-> This is an empty template for the CSS class documentation.  
-> If you are seeing this, it means the documentation for this CSS class has not been written yet...
+This class creates a CSS grid for you to place content in.
+Each child of your component will be placed in the same area, on top of each other.
+This allows you to more easily place content relative to each other.
+
+> **HINT**  
+> The [pile layout](Pile-Layout) is a default layout with this `.pile` class added to the `::content::` slot wrapper.
 
 
 ## Variables
-| Name | Description | Default |
-|------|-------------|---------|
+/
 
 
 ## CSS
 ```css
 /* Base Styling */
-.TODO {
+ .pile {
+    display: grid;
+    grid-template-areas: "pile";
 
+    & > * {
+        grid-area: pile;
+    }
 }
 
 /* Overridable Styling */
-:where(.TODO) {
-
+:where(.pile) {
+    place-content: center;
+    place-items: center;
 }
 ```
-
-
-## Examples
-<details>
-<summary>Example Name</summary>
-<table>
-<td width='50%'>
-
-<!-- IMAGE -->
-
-</td>
-<td width='50%'>
-
-```md
-```
-
-</td>
-</table>
-</details>
