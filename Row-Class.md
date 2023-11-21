@@ -1,41 +1,26 @@
-> **TODO**  
-> This is an empty template for the CSS class documentation.  
-> If you are seeing this, it means the documentation for this CSS class has not been written yet...
+This class creates a CSS grid for you to place content in.
+Each child of your component will be placed in a separate, equally sized, row.
+You can use the `grid-row` CSS property to change the placement and number of rows each child uses.
+
+> **HINT**  
+> The [row layout](Row-Layout) is a default layout with this `.row` class added to the `::content::` slot wrapper.
 
 
 ## Variables
-| Name | Description | Default |
-|------|-------------|---------|
+/
 
 
 ## CSS
 ```css
 /* Base Styling */
-.TODO {
-
+ .row {
+    display: grid;
+    grid-auto-flow: row;
+    grid-auto-rows: 1fr;
 }
 
 /* Overridable Styling */
-:where(.TODO) {
-
+:where(.row) {
+    place-items: center;
 }
 ```
-
-
-## Examples
-<details>
-<summary>Example Name</summary>
-<table>
-<td width='50%'>
-
-<!-- IMAGE -->
-
-</td>
-<td width='50%'>
-
-```md
-```
-
-</td>
-</table>
-</details>
