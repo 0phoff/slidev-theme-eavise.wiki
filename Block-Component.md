@@ -19,7 +19,7 @@ Optionally, you can give it a background image as well.
 <table>
 <td width='50%'>
 
-![block-default](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/e3a3eaf8-d57c-4119-b330-ab5d325d6dfb)
+![block-default](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/c410a8c3-5784-4b7e-8523-9960401fe71d)
 
 </td>
 <td width='50%'>
@@ -43,7 +43,7 @@ between _html-like content_ and **markdown**!
 
 <Block
   color="var(--kul-orange-400)"
-  class="rounded-4 p-5 text-center"
+  class="rounded-4 p-5 text-left"
 >
 
 This is another block.  
