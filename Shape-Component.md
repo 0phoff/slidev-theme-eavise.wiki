@@ -34,11 +34,11 @@ This component allows you to create a variety of different shapes with content.
 
 ## Examples
 <details>
-<summary>Shape Types</summary>
+<summary>Default Shapes</summary>
 <table>
 <td width='50%'>
 
-![shape-type](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/84d6f739-24d7-430d-b752-ef864f2558b9)
+![shape-default](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/84d6f739-24d7-430d-b752-ef864f2558b9)
 
 </td>
 <td width='50%'>
