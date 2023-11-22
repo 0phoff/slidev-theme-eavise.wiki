@@ -151,7 +151,7 @@ logo-color: undefined
 <table>
 <td width='50%'>
 
-![cover-logo](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/f91ce0d6-a953-40a3-a5da-52fd226b4241)
+![cover-logo](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/d0354062-c2e6-44b6-872c-2361e4b00055)
 
 </td>
 <td width='50%'>
@@ -162,6 +162,7 @@ theme: eavise
 style: minimal
 
 author: John Doe
+class: text-left
 ---
 
 # Presentation Title
