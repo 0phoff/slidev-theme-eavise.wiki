@@ -28,10 +28,11 @@
 **COMPONENTS**
 
 [BLOCK](Block-Component)  
-[HEXAGON](Hexagon-Component)  
 [ICON EAVISE](IconEavise-Component)  
 [LOGO EAVISE](LogoEavise-Component)  
 [LOGO EAVISE KUL](LogoEaviseKUL-Component)  
+[SHAPE](Shape-Component)  
+[SHAPE GRID](Shape-Grid-Component)  
 
 ---
 
@@ -44,6 +45,7 @@
 [COLUMN](Column-Class)  
 [PILE](Pile-Class)  
 [ROW](Row-Class)  
+[SHAPE](Shape-Class)  
 [STACK](Stack-Class)  
 
 </div>
