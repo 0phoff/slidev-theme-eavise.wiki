@@ -7,7 +7,8 @@
 [GETTING STARTED](Getting-Started)  
 [THEME CONFIG](Theme-Configuration)  
 [SLOTS](Slots)    
-[TIPS & TRICKS](Tips-&-Tricks)
+[TIPS & TRICKS](Tips-&-Tricks)  
+[PUBLISH](Publish-Your-Presentation)  
 
 ---
 
