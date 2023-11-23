@@ -73,7 +73,7 @@ layout: section
 <table>
 <td width='50%'>
 
-![section-number](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/6622c383-be54-4140-9212-90985668fb65)
+![section-number](https://github.com/0phoff/slidev-theme-eavise/assets/11853089/3c676d39-88b9-4678-9a5d-6c6b086068b4)
 
 </td>
 <td width='50%'>
