@@ -106,6 +106,7 @@ pages:
 
 Whenever you push a new update to your master branch, this action will get started and rebuild your presentation.
 You can then access your presentation by browsing to `https://<username>.gitlab.io/<repository-name>/`.
+You do need to disable the **"Use unique domain"** option under `deploy > pages` to have this fixed URL as your domain.
 
 > **NOTE**  
 > If you created a private repository in Gitlab, only people with access to your repository will be able to view the presentation.
