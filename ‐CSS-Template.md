@@ -20,22 +20,3 @@
 
 }
 ```
-
-
-## Examples
-<details>
-<summary>Example Name</summary>
-<table>
-<td width='50%'>
-
-<!-- IMAGE -->
-
-</td>
-<td width='50%'>
-
-```md
-```
-
-</td>
-</table>
-</details>
